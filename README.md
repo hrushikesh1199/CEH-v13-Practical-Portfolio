@@ -1,22 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0000,35:7F0000,65:B8860B,100:FFD700&height=260&section=header&text=CEH%20v13%20Practical%20Portfolio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ethical%20Hacking%20%7C%20VAPT%20%7C%20Offensive%20Security%20%7C%20Blue%20Team%20Defense&descAlignY=62&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,35:0D0D0D,65:8B0000,100:FF0000&height=260&section=header&text=CEH%20v13%20Practical%20Portfolio&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ethical%20Hacking%20%7C%20VAPT%20%7C%20Offensive%20Security%20%7C%20Blue%20Team%20Defense&descAlignY=62&descSize=17" width="100%"/>
 
 <br>
 
 <a href="https://github.com/hrushikesh1199/CEH-v13-Practical-Portfolio">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=850&lines=Certified+Ethical+Hacker+%7C+CEH+v13;20+Modules+%7C+80%2B+Hands-On+Labs;Reconnaissance+%E2%86%92+Scanning+%E2%86%92+Exploitation;Web+%7C+Network+%7C+Cloud+%7C+Wireless+%7C+Mobile;Offensive+Techniques+%2B+Defensive+Mitigations" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=850&lines=Certified+Ethical+Hacker+%7C+CEH+v13;20+Modules+%7C+80%2B+Hands-On+Labs;Reconnaissance+%E2%86%92+Scanning+%E2%86%92+Exploitation;Web+%7C+Network+%7C+Cloud+%7C+Wireless+%7C+Mobile;Offensive+Techniques+%2B+Defensive+Mitigations" alt="Typing SVG"/>
 </a>
 
 <br>
 
-![EC-Council](https://img.shields.io/badge/EC--Council-CEH%20v13-FFD700?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-8B0000?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules-20%2F20-B8860B?style=for-the-badge)
-![Labs](https://img.shields.io/badge/Hands--On%20Labs-80%2B-7F0000?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-3B0000?style=for-the-badge)
+![EC-Council](https://img.shields.io/badge/EC--Council-CEH%20v13-FF0000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-111111?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules-20%2F20-B30000?style=for-the-badge)
+![Labs](https://img.shields.io/badge/Hands--On%20Labs-80%2B-0D0D0D?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-8B0000?style=for-the-badge)
 
 <br><br>
+
+</div>
 
 **A structured hands-on documentation portfolio covering the complete CEH v13 curriculum.**
 
