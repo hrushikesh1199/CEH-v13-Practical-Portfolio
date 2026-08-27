@@ -451,7 +451,8 @@ For ethical and legal terms, see [`disclaimer.md`](disclaimer.md).
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7971E,50:243B55,100:141E30&height=140&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,35:8B0000,70:0D0D0D,100:050505&height=150&section=footer" width="100%"/>
+
 
 ### ⭐ Star this repository if it helped you learn!
 
@@ -459,6 +460,6 @@ For ethical and legal terms, see [`disclaimer.md`](disclaimer.md).
 
 <br>
 
-`Recon • Analyze • Exploit • Detect • Defend`
+<sub>Built for Ethical Hacking • Penetration Testing • Security Research</sub>
 
 </div>
